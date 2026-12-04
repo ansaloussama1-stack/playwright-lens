@@ -1,0 +1,5 @@
+{ "flows": [
+  { "name": "Empty submit shows an error", "steps": [ {"click": "button[type=submit]"}, {"expectText": ["#msg", "Please enter your name"]} ] },
+  { "name": "Valid submit confirms honestly", "steps": [ {"fill": ["#name", "Amina"]}, {"click": "button[type=submit]"}, {"expectText": ["#msg", "Preview"]}, {"expectAttr": ["#wa", "href", "wa.me"]} ] },
+  { "name": "Desktop: same flow at 1440", "width": 1440, "steps": [ {"fill": ["#name", "Amina"]}, {"press": "Enter"}, {"expectText": ["#msg", "Preview"]} ] }
+] }

@@ -1,0 +1,13 @@
+{
+  "name": "playwright-lens",
+  "version": "0.1.0",
+  "description": "A design verifier built on Playwright: marked screenshots at 5 widths, contrast, overflow culprits, tap targets, keyboard focus, reduced motion, flows and honesty checks. Exits READY or NOT READY.",
+  "type": "module",
+  "bin": { "lens": "bin/lens.mjs" },
+  "files": ["bin", "README.md", "LICENSE"],
+  "scripts": { "test": "node test/selftest.mjs" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "keywords": ["playwright", "design-qa", "accessibility", "visual-testing", "responsive", "frontend"],
+  "dependencies": { "playwright": "^1.57.0" }
+}

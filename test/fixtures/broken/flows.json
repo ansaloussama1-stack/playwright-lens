@@ -1,0 +1,4 @@
+{ "flows": [
+  { "name": "Button responds", "steps": [ {"click": "#go"}, {"expectText": ["#out", "Clicked"]} ] },
+  { "name": "Booking confirms (should fail)", "steps": [ {"click": "#go"}, {"expectText": ["#out", "Booked"]} ] }
+] }
